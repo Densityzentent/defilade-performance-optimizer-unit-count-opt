@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://densityzentent.github.io/defilade-performance-optimizer-unit-count-opt/sitemap.xml
